@@ -1,0 +1,55 @@
+{
+ "id": "./",
+ "name": "আল জাবিরী — কবি ও শিশুসাহিত্যিক",
+ "short_name": "আল জাবিরী",
+ "description": "কবি, ছড়াকার ও শিশুসাহিত্যিক আল জাবিরীর লেখা ও বই — অফলাইনেও পড়া যায়।",
+ "lang": "bn",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F7F3E8",
+ "theme_color": "#0b4a30",
+ "categories": [
+  "books",
+  "education",
+  "lifestyle"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "নির্বাচিত লেখা",
+   "short_name": "লেখা",
+   "url": "./#writings"
+  },
+  {
+   "name": "আমার বই",
+   "short_name": "বই",
+   "url": "./#books"
+  },
+  {
+   "name": "আজকের ছড়া",
+   "short_name": "আজকের ছড়া",
+   "url": "./#today"
+  }
+ ]
+}
