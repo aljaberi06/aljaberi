@@ -1,0 +1,52 @@
+
+:root{--bg:#F7F3E8;--panel:#FFFFFF;--ink:#252525;--mute:#5A6B65;--line:#E2DACB;--accent:#B89552;--accent-soft:#F2E8D5;--river:#0a7a4b;--night:#0b4a30;--title:#A6422F;--night-ink:#F7F3E8;--fs:22px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1f1a;--panel:#16302a;--ink:#EFE9DA;--mute:#A9BDB5;--line:#2A463D;--accent:#D1AD66;--accent-soft:#3A3020;--river:#4fd194;--night:#07281a;--title:#E8937C}}
+:root[data-theme="dark"]{--bg:#0f1f1a;--panel:#16302a;--ink:#EFE9DA;--mute:#A9BDB5;--line:#2A463D;--accent:#D1AD66;--accent-soft:#3A3020;--river:#4fd194;--night:#07281a;--title:#E8937C}
+*,*:before,*:after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.8 "Hind Siliguri",system-ui,sans-serif;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+h1,h2{font-family:"Noto Serif Bengali",Georgia,serif;line-height:1.35;margin:0}
+a{color:inherit}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.bar{background:var(--night);color:var(--night-ink);border-bottom:3px solid var(--accent)}
+.bar .wrap{display:flex;justify-content:space-between;gap:14px;padding:12px 20px;font-size:16px}
+.bar a{text-decoration:none;font-weight:500}.bar a:hover{color:var(--accent)}
+article{padding:36px 0 28px}
+.cat{display:inline-block;font-size:14px;padding:2px 12px;border-radius:999px;background:var(--accent-soft);font-weight:600}
+h1{font-size:clamp(30px,7vw,42px);font-weight:700;color:var(--title);margin:14px 0 6px}
+.by{margin:0 0 22px;color:var(--mute);font-size:16px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tools button{font:inherit;font-size:16px;padding:6px 14px;border-radius:8px;border:1.5px solid var(--river);background:transparent;color:var(--river);cursor:pointer;font-weight:500}
+.poem{font-size:var(--fs);line-height:1.9;font-family:"Hind Siliguri",system-ui,sans-serif}
+.poem p{margin:0 0 1.3em}
+.poem .l{display:block}
+.nav2{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:8px 0 56px}
+.nav2 a{display:block;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:var(--panel);text-decoration:none;font-size:16px}
+.nav2 a small{display:block;color:var(--mute)}.nav2 a:last-child{text-align:right}
+.nav2 a:hover{border-color:var(--accent)}
+@media print{.bar,.tools,.nav2{display:none}body{background:#fff;color:#000}}
+
+.hero{margin:0 0 22px}
+.hero img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--line)}
+@media print{.hero img{max-height:9cm;width:auto}}
+
+.tools select{font:inherit;font-size:16px;padding:6px 10px;border-radius:8px;border:1.5px solid var(--river);background:var(--panel);color:var(--ink)}
+.speaking{background:var(--accent-soft);border-radius:8px;box-shadow:0 0 0 6px var(--accent-soft)}
+.rd-note{font-size:15px;color:var(--mute);margin:-12px 0 20px}
+@media print{#rd-play,#rd-stop,#rd-rate,.rd-note{display:none}}
+
+.poem.picking .l{cursor:pointer;border-radius:8px;outline:1.5px dashed var(--line);outline-offset:2px}
+.poem.picking .l.pick{background:var(--accent-soft);outline:2px solid var(--accent)}
+.pickbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:60;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--panel);color:var(--ink);border:1.5px solid var(--river);border-radius:14px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.pickbar[hidden]{display:none}
+.pb-t{font-size:15px}.pb-a{display:flex;gap:8px}
+.pickbar button{font:inherit;font-size:16px;font-weight:600;padding:7px 14px;border-radius:8px;border:1.5px solid var(--river);background:transparent;color:var(--river);cursor:pointer}
+.pickbar .pb-ok{background:var(--river);color:#fff}.pickbar .pb-ok:disabled{opacity:.45}
+.cardmodal{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:14px;overflow:auto}
+.cm-box{background:var(--panel);border-radius:16px;padding:14px;max-width:440px;width:100%;max-height:100%;overflow:auto}
+.cm-canvas{display:block;width:100%;height:auto;border-radius:10px}
+.cm-note{margin:10px 2px;font-size:15px;color:var(--mute)}
+.cm-btns{display:flex;flex-wrap:wrap;gap:8px}
+.cm-btns button{flex:1 1 auto;font:inherit;font-size:16px;font-weight:600;padding:9px 14px;border-radius:8px;border:1.5px solid var(--river);background:transparent;color:var(--river);cursor:pointer}
+.cm-btns .cm-share{background:var(--river);color:#fff}
+body.modal-open{overflow:hidden}
+@media print{#card-btn,#theme-btn,.pickbar,.cardmodal{display:none}}
